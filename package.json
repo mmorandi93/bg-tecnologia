@@ -1,0 +1,27 @@
+{
+  "name": "bg-tecnologia-solar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site institucional da BG Tecnologia Solar & Climatização",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:static": "vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.453.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.1",
+    "@types/react-dom": "^19.2.1",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "5.9.3",
+    "vite": "^7.3.7"
+  },
+  "packageManager": "pnpm@10.18.0"
+}
